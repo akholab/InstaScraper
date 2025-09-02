@@ -1,0 +1,15 @@
+# Instagram Login Credentials Template
+# Copy this file to .env and fill in your credentials
+# IMPORTANT: Never commit .env file to version control!
+
+# Your Instagram username (without @)
+INSTAGRAM_USERNAME=your_instagram_username
+
+# Your Instagram password
+INSTAGRAM_PASSWORD=your_instagram_password
+
+# Security Notes:
+# - Keep this file secure and never share it
+# - Consider using a dedicated Instagram account for data collection
+# - Disable two-factor authentication on the account you use
+# - Be aware of Instagram's rate limits and terms of service
