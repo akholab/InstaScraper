@@ -1,2 +1,14 @@
+<<<<<<< HEAD
 instaloader>=4.14.0
 python-dotenv>=1.0.0
+=======
+instaloader>=4.10.0
+pathlib2>=2.3.7; python_version < "3.4"
+pandas>=1.3.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+numpy>=1.21.0
+requests>=2.25.0
+selenium>=4.0.0
+lxml>=4.6.0
+>>>>>>> 3400d6d732d268a14047f6bb434e2c426f2804bc
